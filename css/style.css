@@ -38,11 +38,18 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, p, ul, ol {
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol {
   margin: 0;
 }
 
-ul, ol {
+ul,
+ol {
   padding: 0;
   list-style: none;
 }
@@ -277,6 +284,10 @@ code {
   text-align: center;
 }
 
+.project .app {
+  background: #ffe4e4;
+}
+
 /* II. Items */
 .item {
   padding: 20px;
@@ -285,7 +296,7 @@ code {
   background: var(--grad-panel);
 }
 
-.item + .item {
+.item+.item {
   margin-top: 16px;
 }
 
@@ -338,23 +349,23 @@ code {
 
 .item__sub {
   margin: 16px 0 10px;
-  font-size: 13px;
+  font-size: 17px;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--blue-dark);
 }
 
-.list > li {
+.list>li {
   position: relative;
   padding-left: 26px;
 }
 
-.list > li + li {
+.list>li+li {
   margin-top: 8px;
 }
 
-.list > li::before {
+.list>li::before {
   content: "";
   position: absolute;
   top: 0.3em;
@@ -387,6 +398,10 @@ code {
   border-radius: 10px;
   background: var(--green-soft);
   font-weight: 700;
+}
+
+.result .new {
+  color: #f21251;
 }
 
 .result .icon {
@@ -505,7 +520,7 @@ code {
 }
 
 .item--highlight .item__sub {
-  color: #cfe0ff;
+  color: #fff;
 }
 
 .item--highlight .bug {
@@ -549,7 +564,7 @@ code {
   background: var(--grad-panel);
 }
 
-.skill + .skill {
+.skill+.skill {
   margin-top: 14px;
 }
 
@@ -634,7 +649,7 @@ code {
   padding-bottom: 16px;
 }
 
-.tech + .tech {
+.tech+.tech {
   padding-top: 16px;
   border-top: 1px solid var(--blue-line);
 }
