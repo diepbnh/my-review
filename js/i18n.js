@@ -66,7 +66,7 @@
 
     // III. New skills
     's3.title': 'New Skills',
-    's3.android.desc': 'Learning Jetpack Compose, focused on building UI.',
+    's3.android.desc': 'Learning Kotlin &amp; Jetpack Compose, focused on building UI.',
     's3.android.result': 'Results:',
     's3.android.c1': 'Learned the fundamentals of Kotlin and Jetpack Compose.',
     's3.android.c2': 'Practiced building UI with Compose components: Column, Row, Box, Text, Button, Image, ' +
