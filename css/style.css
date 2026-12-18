@@ -18,6 +18,7 @@
   --green-dark: #15803d;
   --green-line: #22c55e;
   --green-soft: #e9f9ef;
+  --green-new: #78b82a;
   --font: "Noto Sans", sans-serif;
   --font-num: "Montserrat", sans-serif;
 }
@@ -37,9 +38,9 @@ body {
   background: var(--bg);
   -webkit-font-smoothing: antialiased;
   /* Disable text selection/copy; disable iOS long-press menu */
-  -webkit-user-select: none;
+  /* -webkit-user-select: none;
   user-select: none;
-  -webkit-touch-callout: none;
+  -webkit-touch-callout: none; */
 }
 
 h1,
@@ -119,7 +120,7 @@ code {
 }
 
 .tag--sm {
-  padding: 2px 10px;
+  padding: 8px 10px;
   font-size: 12.5px;
 }
 
@@ -212,6 +213,40 @@ code {
   font-weight: 700;
   text-transform: uppercase;
   color: var(--blue-dark);
+}
+
+/* "NEW!" speech-bubble sticker pinned to the card's top-right corner */
+.block--new {
+  position: relative;
+}
+
+.block__new {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  z-index: 1;
+  padding: 6px 12px 5px;
+  background: var(--green-new);
+  color: var(--white);
+  font-family: var(--font-num);
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  filter: drop-shadow(4px 4px 0 rgba(0, 0, 0, 0.08));
+}
+
+/* Bubble tail: right triangle under the bubble, pointing down-left */
+.block__new::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 26%;
+  width: 16px;
+  height: 10px;
+  background: var(--green-new);
+  clip-path: polygon(0 0, 100% 0, 0 100%);
 }
 
 .block__num {
@@ -389,7 +424,7 @@ code {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-top: 8px;
+  margin-top: 12px;
 }
 
 .result {
@@ -829,8 +864,20 @@ code {
     width: 260px;
   }
 
+  /* Single column: flatten both columns so the first section of each
+     column leads -> I, III, II, IV, V */
   .layout {
-    grid-template-columns: minmax(0, 1fr);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .layout__col {
+    display: contents;
+  }
+
+  .layout__col > .block:not(:first-child) {
+    order: 1;
   }
 }
 
