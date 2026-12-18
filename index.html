@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Tự đánh giá hiệu suất làm việc 2026 | Bạch Ngọc Hồng Điệp</title>
+  <title data-i18n="meta.title">Tự đánh giá hiệu suất làm việc 2026 | Bạch Ngọc Hồng Điệp</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -13,6 +13,8 @@
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <!-- <script src="js/no-copy.js" defer></script> -->
+  <script src="js/lightbox.js" defer></script>
+  <script src="js/i18n.js" defer></script>
 </head>
 
 <body>
@@ -111,6 +113,12 @@
       <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
       <path d="M4 22v-7" />
     </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14" />
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="M18 6 6 18M6 6l12 12" />
+    </symbol>
 
     <!-- Brand logos (Simple Icons 15.0.0) -->
     <symbol id="l-android" viewBox="0 0 24 24">
@@ -169,10 +177,16 @@
 
   <header class="hero">
     <div class="container hero__inner">
+      <div class="lang-switch" role="group" aria-label="Language / Ngôn ngữ">
+        <button class="lang-switch__btn" type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+        <span class="lang-switch__sep" aria-hidden="true">|</span>
+        <button class="lang-switch__btn" type="button" data-lang="vi" lang="vi" aria-pressed="true">VN</button>
+      </div>
+
       <div class="hero__text">
         <h1 class="hero__name">Bạch Ngọc Hồng Điệp</h1>
         <p class="hero__role">Frontend Developer <span>(Website &amp; Mobile App)</span></p>
-        <p class="hero__title">Tự Đánh Giá Hiệu Suất Làm Việc Năm 2026</p>
+        <p class="hero__title" data-i18n="hero.title">Tự Đánh Giá Hiệu Suất Làm Việc Năm 2026</p>
       </div>
 
       <svg class="hero__art" viewBox="0 0 420 240" aria-hidden="true">
@@ -261,7 +275,7 @@
 
       <!-- I. Dự án -->
       <section class="block">
-        <h2 class="block__title"><span class="block__num">I</span>Các dự án đã tham gia</h2>
+        <h2 class="block__title"><span class="block__num">I</span><span data-i18n="s1.title">Các dự án đã tham gia</span></h2>
         <ol class="projects">
           <li class="project">
             <span class="project__no">1</span>
@@ -316,23 +330,23 @@
 
       <!-- II. Hiệu suất -->
       <section class="block">
-        <h2 class="block__title"><span class="block__num">II</span>Tự đánh giá hiệu suất làm việc</h2>
+        <h2 class="block__title"><span class="block__num">II</span><span data-i18n="s2.title">Tự đánh giá hiệu suất làm việc</span></h2>
 
         <article class="item">
           <div class="item__head">
             <span class="item__no">1</span>
-            <h3 class="item__title">Hoàn thành công việc - Chất lượng UI</h3>
+            <h3 class="item__title" data-i18n="s2.i1.title">Hoàn thành công việc - Chất lượng UI</h3>
             <span class="item__icon"><svg class="icon">
                 <use href="#i-target" />
               </svg></span>
           </div>
           <ul class="list">
-            <li><strong>Tiến độ công việc:</strong> Đúng tiến độ hoặc sớm hơn dự kiến.</li>
-            <li><strong>Kiểm soát chất lượng:</strong> Chủ động self-check bug trước khi gửi QC. <br>
+            <li data-i18n="s2.i1.l1"><strong>Tiến độ công việc:</strong> Đúng tiến độ hoặc sớm hơn dự kiến.</li>
+            <li data-i18n="s2.i1.l2"><strong>Kiểm soát chất lượng:</strong> Chủ động self-check bug trước khi gửi QC. <br>
               Thời gian rảnh ngồi rà soát bugs và tự tạo Task trên Jira tự assign chính mình.</li>
-            <li><strong>Độ chính xác UI:</strong> Cố gắng ưu tiên độ chính xác 100% mức có thể, tối thiểu 98% theo thiết
+            <li data-i18n="s2.i1.l3"><strong>Độ chính xác UI:</strong> Cố gắng ưu tiên độ chính xác 100% mức có thể, tối thiểu 98% theo thiết
               kế Figma và yêu cầu QC.</li>
-            <li><strong>Phối hợp team:</strong> Sẵn sàng và chủ động trao đổi với
+            <li data-i18n="s2.i1.l4"><strong>Phối hợp team:</strong> Sẵn sàng và chủ động trao đổi với
               <strong>team Designer US</strong>, <strong>team Dev</strong> xử lý các vấn đề UI khi cần.
             </li>
           </ul>
@@ -341,23 +355,23 @@
         <article class="item">
           <div class="item__head">
             <span class="item__no">2</span>
-            <h3 class="item__title">Chủ động cải thiện và tối ưu code</h3>
+            <h3 class="item__title" data-i18n="s2.i2.title">Chủ động cải thiện và tối ưu code</h3>
             <span class="item__icon"><svg class="icon">
                 <use href="#i-code" />
               </svg></span>
           </div>
           <ul class="list">
-            <li>Chủ động tạo task trên Jira <strong>(Enhance)</strong> khi phát hiện ra bug, tự assign chính mình để xử
+            <li data-i18n="s2.i2.l1">Chủ động tạo task trên Jira <strong>(Enhance)</strong> khi phát hiện ra bug, tự assign chính mình để xử
               lý bug, <strong>refactor</strong>, tối ưu và loại bỏ <strong>dead code </strong>(CarMD Connect App).</li>
-            <li>Chủ động nghiên cứu, <strong>không bỏ cuộc</strong> với những issue khó, để cải thiện UI hiển thị trên
-              nhiều thiết bị IOS, Android, đặc biệt là các thiết bị cũ:
+            <li><span data-i18n="s2.i2.l2">Chủ động nghiên cứu, <strong>không bỏ cuộc</strong> với những issue khó, để cải thiện UI hiển thị trên
+              nhiều thiết bị IOS, Android, đặc biệt là các thiết bị cũ:</span>
               <ul class="devices">
                 <li class="tag tag--sm">Pixel 1</li>
                 <li class="tag tag--sm">Pixel 8</li>
                 <li class="tag tag--sm">iPhone X</li>
                 <li class="tag tag--sm">iPhone 11</li>
                 <li class="tag tag--sm">iPhone 6s</li>
-                <li class="tag tag--sm">iOS 15.6 trở lên</li>
+                <li class="tag tag--sm" data-i18n="s2.i2.ios">iOS 15.6 trở lên</li>
               </ul>
             </li>
           </ul>
@@ -365,34 +379,34 @@
             <svg class="icon">
               <use href="#i-check" />
             </svg>
-            <span><strong>Kết quả đạt được:</strong> UI chạy tốt trên các thiết bị đã được QC kiểm thử.</span>
+            <span data-i18n="s2.i2.result"><strong>Kết quả đạt được:</strong> UI chạy tốt trên các thiết bị đã được QC kiểm thử.</span>
           </p>
         </article>
 
         <article class="item">
           <div class="item__head">
             <span class="item__no">3</span>
-            <h3 class="item__title">Chuẩn bị cho Sprint tiếp theo</h3>
+            <h3 class="item__title" data-i18n="s2.i3.title">Chuẩn bị cho Sprint tiếp theo</h3>
             <span class="item__icon"><svg class="icon">
                 <use href="#i-calendar" />
               </svg></span>
           </div>
           <ul class="list">
-            <li>Sau khi hoàn thành task sprint hiện tại, chủ động nghiên cứu UI phức tạp và làm trước template của
+            <li data-i18n="s2.i3.l1">Sau khi hoàn thành task sprint hiện tại, chủ động nghiên cứu UI phức tạp và làm trước template của
               sprint kế tiếp (đã có trên Figma).</li>
           </ul>
           <p class="result">
             <svg class="icon">
               <use href="#i-check" />
             </svg>
-            <span><strong>Kết quả đạt được:</strong> Rút ngắn thời gian làm UI khi bắt đầu Sprint mới.</span>
+            <span data-i18n="s2.i3.result"><strong>Kết quả đạt được:</strong> Rút ngắn thời gian làm UI khi bắt đầu Sprint mới.</span>
           </p>
         </article>
 
         <article class="item item--highlight">
           <div class="item__head">
             <span class="item__no">4</span>
-            <h3 class="item__title">Khó khăn và cách giải quyết</h3>
+            <h3 class="item__title" data-i18n="s2.i4.title">Khó khăn và cách giải quyết</h3>
             <span class="item__icon"><svg class="icon">
                 <use href="#i-tool" />
               </svg></span>
@@ -401,76 +415,76 @@
             <div class="split__box split__box--problem">
               <span class="split__label"><svg class="icon">
                   <use href="#i-alert" />
-                </svg>Khó khăn</span>
-              <p>UI hoạt động khác nhau giữa iOS, Android, các phiên bản hệ điều hành và đời thiết bị, cần thời gian
+                </svg><span data-i18n="s2.i4.problem">Khó khăn</span></span>
+              <p data-i18n="s2.i4.problemText">UI hoạt động khác nhau giữa iOS, Android, các phiên bản hệ điều hành và đời thiết bị, cần thời gian
                 nghiên cứu và kiểm thử.</p>
             </div>
             <div class="split__box split__box--solution">
               <span class="split__label"><svg class="icon">
                   <use href="#i-bulb" />
-                </svg>Giải pháp</span>
-              <p>Chủ động nghiên cứu, thử nghiệm để tìm hướng phù hợp, khắc phục issue và hoàn thành task được QC kiểm
+                </svg><span data-i18n="s2.i4.solution">Giải pháp</span></span>
+              <p data-i18n="s2.i4.solutionText">Chủ động nghiên cứu, thử nghiệm để tìm hướng phù hợp, khắc phục issue và hoàn thành task được QC kiểm
                 thử.</p>
             </div>
           </div>
 
-          <p class="item__sub">Một số bug khó đã xử lý</p>
+          <p class="item__sub" data-i18n="s2.i4.bugs">Một số bug khó đã xử lý</p>
           <ol class="bugs">
             <li class="bug">
               <span class="bug__no">01</span>
               <div>
                 <h4 class="bug__title">Safe Area Bottom</h4>
-                <p>Vùng hiển thị phía dưới khác nhau trên từng thiết bị và hệ điều hành.</p>
+                <p data-i18n="s2.i4.b1">Vùng hiển thị phía dưới khác nhau trên từng thiết bị và hệ điều hành.</p>
               </div>
             </li>
             <li class="bug">
               <span class="bug__no">02</span>
               <div>
                 <h4 class="bug__title">Calendar (ion-datetime)</h4>
-                <p>Khắc phục tình trạng chạy không ổn định trên iOS.</p>
+                <p data-i18n="s2.i4.b2">Khắc phục tình trạng chạy không ổn định trên iOS.</p>
               </div>
             </li>
             <li class="bug">
               <span class="bug__no">03</span>
               <div>
-                <h4 class="bug__title">Input trên iOS</h4>
-                <p>Con trỏ nhấp nháy bị lệch ra ngoài vùng input; input chatbot trên iOS.</p>
+                <h4 class="bug__title" data-i18n="s2.i4.b3t">Input trên iOS</h4>
+                <p data-i18n="s2.i4.b3">Con trỏ nhấp nháy bị lệch ra ngoài vùng input; input chatbot trên iOS.</p>
               </div>
             </li>
             <li class="bug">
               <span class="bug__no">04</span>
               <div>
                 <h4 class="bug__title">Dropdown list</h4>
-                <p>Danh sách xổ xuống bị cắt khi nằm trong <code>&lt;ion-card&gt;</code> trên iOS.</p>
+                <p data-i18n="s2.i4.b4">Danh sách xổ xuống bị cắt khi nằm trong <code>&lt;ion-card&gt;</code> trên iOS.</p>
               </div>
             </li>
             <li class="bug">
               <span class="bug__no">05</span>
               <div>
                 <h4 class="bug__title">Custom Popup &amp; Tutorial</h4>
-                <p>Lớp backdrop và thứ tự z-index nằm đúng trên header, footer, content trên iOS và Android.</p>
+                <p data-i18n="s2.i4.b5">Lớp backdrop và thứ tự z-index nằm đúng trên header, footer, content trên iOS và Android.</p>
               </div>
             </li>
             <li class="bug">
               <span class="bug__no">06</span>
               <div>
                 <h4 class="bug__title">Nested ion-content</h4>
-                <p>Hai <code>&lt;ion-content&gt;</code> lồng nhau: Cố định phần top, chiều cao vùng scroll tự đúng trên
+                <p data-i18n="s2.i4.b6">Hai <code>&lt;ion-content&gt;</code> lồng nhau: Cố định phần top, chiều cao vùng scroll tự đúng trên
                   mọi màn hình, không hard-code.</p>
               </div>
             </li>
             <li class="bug">
               <span class="bug__no">07</span>
               <div>
-                <h4 class="bug__title">Scroll Behavior trên iOS</h4>
-                <p>Phát hiện và cách khắc phục kiểm soát tự scroll: Tắt khi content ngắn, bật khi content dài.</p>
+                <h4 class="bug__title" data-i18n="s2.i4.b7t">Scroll Behavior trên iOS</h4>
+                <p data-i18n="s2.i4.b7">Phát hiện và cách khắc phục kiểm soát tự scroll: Tắt khi content ngắn, bật khi content dài.</p>
               </div>
             </li>
             <li class="bug">
               <span class="bug__no">08</span>
               <div>
-                <h4 class="bug__title">Font Family trên iOS</h4>
-                <p>Phát hiện và xử lý lỗi font import không được nhận diện, hiển thị sai.</p>
+                <h4 class="bug__title" data-i18n="s2.i4.b8t">Font Family trên iOS</h4>
+                <p data-i18n="s2.i4.b8">Phát hiện và xử lý lỗi font import không được nhận diện, hiển thị sai.</p>
               </div>
             </li>
           </ol>
@@ -478,7 +492,7 @@
             <svg class="icon">
               <use href="#i-check" />
             </svg>
-            <span><strong>Kết quả đạt được:</strong> Cho đến hiện tại chưa có issue nào bị bỏ qua mà không fix được, đáp
+            <span data-i18n="s2.i4.result"><strong>Kết quả đạt được:</strong> Cho đến hiện tại chưa có issue nào bị bỏ qua mà không fix được, đáp
               ứng đúng thiết kế Figma và yêu cầu QC, tất cả thể hiện rõ trên task Jira.</span>
           </p>
         </article>
@@ -486,13 +500,13 @@
         <article class="item">
           <div class="item__head">
             <span class="item__no">5</span>
-            <h3 class="item__title">Chia sẻ kiến thức</h3>
+            <h3 class="item__title" data-i18n="s2.i5.title">Chia sẻ kiến thức</h3>
             <span class="item__icon"><svg class="icon">
                 <use href="#i-users" />
               </svg></span>
           </div>
           <ul class="list">
-            <li>Sẵn sàng chia sẻ code, kiến thức và kinh nghiệm với Leader và Team.</li>
+            <li data-i18n="s2.i5.l1">Sẵn sàng chia sẻ code, kiến thức và kinh nghiệm với Leader và Team.</li>
           </ul>
         </article>
       </section>
@@ -502,7 +516,7 @@
 
       <!-- III. Kỹ năng -->
       <section class="block block--new">
-        <h2 class="block__title"><span class="block__num">III</span>Cập nhật kỹ năng mới</h2>
+        <h2 class="block__title"><span class="block__num">III</span><span data-i18n="s3.title">Cập nhật kỹ năng mới</span></h2>
         <span class="block__new">New!</span>
 
         <article class="skill">
@@ -512,17 +526,17 @@
               </svg></span>
             <div class="skill__body">
               <h3 class="skill__name">Android Native (Kotlin)</h3>
-              <p class="skill__desc">Học Jetpack Compose, tập trung xây dựng UI.</p>
+              <p class="skill__desc" data-i18n="s3.android.desc">Học Jetpack Compose, tập trung xây dựng UI.</p>
             </div>
           </div>
           <div class="result result--block">
-            <strong>Kết quả đạt được:</strong>
+            <strong data-i18n="s3.android.result">Kết quả đạt được:</strong>
             <ul class="checks">
-              <li>Nắm được kiến thức cơ bản về Kotlin và Jetpack Compose.</li>
-              <li>Thực hành xây dựng giao diện bằng các thành phần Compose: Column, Row, Box, Text, Button, Image,
+              <li data-i18n="s3.android.c1">Nắm được kiến thức cơ bản về Kotlin và Jetpack Compose.</li>
+              <li data-i18n="s3.android.c2">Thực hành xây dựng giao diện bằng các thành phần Compose: Column, Row, Box, Text, Button, Image,
                 Modifier, spacing, typography…</li>
-              <li>Biết cách xây dựng function, component tái sử dụng trong toàn app</li>
-              <li><strong class="new">Có thể tham gia vào dự án thực tế</strong></li>
+              <li data-i18n="s3.android.c3">Biết cách xây dựng function, component tái sử dụng trong toàn app</li>
+              <li data-i18n="s3.android.c4"><strong class="new">Có thể tham gia vào dự án thực tế</strong></li>
             </ul>
           </div>
         </article>
@@ -534,7 +548,7 @@
               </svg></span>
             <div class="skill__body">
               <h3 class="skill__name">Shopify</h3>
-              <p class="skill__desc">Bước đầu tìm hiểu.</p>
+              <p class="skill__desc" data-i18n="s3.shopify.desc">Bước đầu tìm hiểu.</p>
             </div>
           </div>
         </article>
@@ -545,8 +559,8 @@
                 <use href="#i-languages" />
               </svg></span>
             <div class="skill__body">
-              <h3 class="skill__name">Tiếng Anh</h3>
-              <p class="skill__desc">Tham gia lớp học và nhận Bonus học viên có cải thiện.</p>
+              <h3 class="skill__name" data-i18n="s3.english.name">Tiếng Anh</h3>
+              <p class="skill__desc" data-i18n="s3.english.desc">Tham gia lớp học và nhận Bonus học viên có cải thiện.</p>
             </div>
             <svg class="skill__badge" viewBox="0 0 36 40" aria-hidden="true">
               <path d="M10 2h7l-4 14H6z" fill="#e5484d" />
@@ -562,7 +576,7 @@
 
       <!-- IV. Công nghệ & AI -->
       <section class="block">
-        <h2 class="block__title"><span class="block__num">IV</span>Công nghệ và AI</h2>
+        <h2 class="block__title"><span class="block__num">IV</span><span data-i18n="s4.title">Công nghệ và AI</span></h2>
 
         <div class="tech">
           <h3 class="tech__label">AI Tools</h3>
@@ -592,7 +606,25 @@
               Playwright MCP
             </li>
           </ul>
-           
+          <ol class="numbered">
+            <li><span data-i18n="s4.uiqa.intro">Sử dụng Claude AI để tạo Custom Plugin: <strong class="nowrap">UI-QA :</strong></span>
+              <div class="code-block">
+                <pre><code>/ui-qa:check
+/ui-qa:verify
+/ui-qa:notes
+/ui-qa:dashboard</code></pre>
+                <a class="code-block__btn" href="images/qa.png" data-lightbox="Giao diện trang Dashboard UI QA"
+                  aria-label="Xem hình giao diện Dashboard UI QA" title="Xem hình Dashboard"
+                  data-i18n-attr="aria-label:s4.uiqa.btnLabel;title:s4.uiqa.btnTitle;data-lightbox:s4.uiqa.imgAlt"><svg class="icon">
+                    <use href="#i-plus" />
+                  </svg></a>
+              </div>
+              <strong><span data-i18n="s4.uiqa.fn1">Chức năng: Tầm Soát độ chính xác UI so với bản Figma và trả kết quả về trang</span>
+                <a class="link" href="https://claude.ai/artifact/WpCwYfYN1AnzF1crFYibEj?sk=3RrcspQElOpEDYhdROfrxw"
+                  target="_blank" rel="noopener noreferrer">Dashboard UI QA</a>
+                <span data-i18n="s4.uiqa.fn2">đang trong giai đoạn triển khai thử nghiệm cá nhân.</span></strong>
+            </li>
+          </ol>
         </div>
 
         <div class="tech">
@@ -611,50 +643,53 @@
               Stylelint
             </li>
           </ul>
-          <p>Sử dụng trong dự án CarMD Connect để phát hiện code smell, các vấn đề về coding standard, hỗ trợ
-            refactor và nâng cao chất lượng code.</p>
-         
+          <ol class="numbered">
+            <li data-i18n="s4.cq.l1">Sử dụng trong dự án CarMD Connect để phát hiện code smell, các vấn đề về coding standard, hỗ trợ
+              refactor và nâng cao chất lượng code.</li>
+            
+          </ol>
         </div>
 
         <div class="note">
           <h3 class="note__title"><svg class="icon">
               <use href="#i-shield" />
-            </svg>Nguyên tắc sử dụng AI</h3>
-          <p>Xem AI là công cụ hỗ trợ, không thay thế tư duy chuyên môn. Chủ động kiểm tra, xác thực kết quả trước khi
+            </svg><span data-i18n="s4.note.title">Nguyên tắc sử dụng AI</span></h3>
+          <p data-i18n="s4.note.text">Xem AI là công cụ hỗ trợ, không thay thế tư duy chuyên môn. Chủ động kiểm tra, xác thực kết quả trước khi
             áp dụng và chịu trách nhiệm về chất lượng code.</p>
         </div>
       </section>
 
       <!-- V. Định hướng -->
       <section class="block">
-        <h2 class="block__title"><span class="block__num">V</span>Định hướng phát triển năm 2027</h2>
+        <h2 class="block__title"><span class="block__num">V</span><span data-i18n="s5.title">Định hướng phát triển năm 2027</span></h2>
         <ul class="goals">
           <li class="goal">
             <span class="goal__icon"><svg class="icon">
                 <use href="#i-trend" />
               </svg></span>
-            <p>Tiếp tục cập nhật kỹ năng UI, tối ưu code và xử lý vấn đề UI trên nhiều thiết bị cho
-              <strong>App</strong>.</p>
+            <p data-i18n="s5.g1">Tiếp tục cập nhật kỹ năng UI, tối ưu code và xử lý vấn đề UI trên nhiều thiết bị cho
+              <strong>App</strong>.
+            </p>
           </li>
 
           <li class="goal">
             <span class="goal__icon"><svg class="icon">
                 <use href="#i-book" />
               </svg></span>
-            <p>Tiếp tục học <strong>Android UI Development – Kotlin &amp; Jetpack Compose,</strong> cải thiện tiếng Anh.
+            <p data-i18n="s5.g2">Tiếp tục học <strong>Android UI Development – Kotlin &amp; Jetpack Compose,</strong> cải thiện tiếng Anh.
             </p>
           </li>
           <li class="goal">
             <span class="goal__icon"><svg class="icon">
                 <use href="#i-flag" />
               </svg></span>
-            <p>Duy trì tư duy độc lập và chủ động đóng góp vào chất lượng sản phẩm.</p>
+            <p data-i18n="s5.g3">Duy trì tư duy độc lập và chủ động đóng góp vào chất lượng sản phẩm.</p>
           </li>
           <li class="goal">
             <span class="goal__icon"><svg class="icon">
                 <use href="#i-cpu" />
               </svg></span>
-            <p>Tiếp tục nghiên cứu ứng dụng Claude AI và cách viết Plugin, Skills hỗ trợ trong công việc.</p>
+            <p data-i18n="s5.g4">Tiếp tục nghiên cứu ứng dụng Claude AI và cách viết Plugin, Skills hỗ trợ trong công việc.</p>
           </li>
         </ul>
       </section>
@@ -662,8 +697,15 @@
   </main>
 
   <footer class="footer">
-    <div class="container">Bạch Ngọc Hồng Điệp · Tự đánh giá hiệu suất làm việc năm 2026</div>
+    <div class="container" data-i18n="footer">Bạch Ngọc Hồng Điệp · Tự đánh giá hiệu suất làm việc năm 2026</div>
   </footer>
+
+  <!-- Image lightbox (js/lightbox.js) -->
+  <dialog class="lightbox" id="lightbox" aria-label="Xem ảnh" data-i18n-attr="aria-label:lightbox.label">
+    <button class="lightbox__close" type="button" aria-label="Đóng" data-i18n-attr="aria-label:lightbox.close"><svg class="icon">
+        <use href="#i-close" />
+      </svg></button>
+  </dialog>
 </body>
 
 </html>
