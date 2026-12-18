@@ -113,7 +113,25 @@ code {
   font-size: inherit;
 }
 
+/* The link covers the whole box: click anywhere to open the image; "+" marks it top-right */
 .code-block__btn {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  cursor: zoom-in;
+  transition: box-shadow 0.2s ease;
+}
+
+.code-block__btn:hover {
+  box-shadow: inset 0 0 0 1px rgba(165, 214, 255, 0.45);
+}
+
+.code-block__btn:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.code-block__plus {
   position: absolute;
   top: 10px;
   right: 10px;
@@ -124,21 +142,15 @@ code {
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.12);
   color: var(--white);
-  cursor: zoom-in;
   transition: background 0.2s ease;
 }
 
-.code-block__btn:hover,
-.code-block__btn:focus-visible {
+.code-block__btn:hover .code-block__plus,
+.code-block__btn:focus-visible .code-block__plus {
   background: var(--blue);
 }
 
-.code-block__btn:focus-visible {
-  outline: 2px solid var(--code-text);
-  outline-offset: 2px;
-}
-
-.code-block__btn .icon {
+.code-block__plus .icon {
   width: 18px;
   height: 18px;
   stroke-width: 2.2;
@@ -268,6 +280,7 @@ body:has(.lightbox[open]) {
 .hero {
   border-bottom: 1px solid var(--blue-line);
   background: linear-gradient(120deg, #dfeaff 0%, #f6f9ff 50%, #d7e5ff 100%);
+  padding-top: 10px;
 }
 
 .hero__inner {
@@ -355,7 +368,7 @@ body:has(.lightbox[open]) {
   margin-top: 10px;
   font-size: 29px;
   line-height: 1.4;
-  font-weight: 900;
+  font-weight: 700;
   text-transform: uppercase;
   color: var(--blue);
 }
@@ -526,7 +539,7 @@ body:has(.lightbox[open]) {
 }
 
 .project .app {
-  background: #ffe4e4;
+  background: #ffdbdb;
 }
 
 /* II. Items */
@@ -851,6 +864,9 @@ body:has(.lightbox[open]) {
   display: flex;
   align-items: center;
   gap: 14px;
+  @media (max-width: 480px) {
+     align-items: flex-start;
+  }
 }
 
 .skill__icon {
@@ -1128,17 +1144,19 @@ body:has(.lightbox[open]) {
 }
 
 @media (max-width: 767.98px) {
+  /* Text left, small illustration right */
   .hero__inner {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-    padding-top: 28px;
+    gap: 16px;
+    padding-top: 60px; /* room for the EN | VN switch above the name */
     padding-bottom: 24px;
   }
 
+  .hero__text {
+    min-width: 0;
+  }
+
   .hero__art {
-    width: 100%;
-    max-width: 300px;
+    width: 200px;
   }
 
   .bugs {
@@ -1162,7 +1180,7 @@ body:has(.lightbox[open]) {
   }
 
   .hero__name {
-    font-size: 28px;
+    font-size: 6.5vw;
   }
 
   .hero__role {
@@ -1176,6 +1194,10 @@ body:has(.lightbox[open]) {
 
   .hero__text::after {
     margin-top: 16px;
+  }
+
+  .hero__art {
+    width: 120px;
   }
 
   .layout {
@@ -1273,6 +1295,13 @@ body:has(.lightbox[open]) {
 
   .logo-card {
     font-size: 13px;
+  }
+}
+
+/* Small phones (480px and below): text only in the hero */
+@media (max-width: 480px) {
+  .hero__art {
+    display: none;
   }
 }
 
