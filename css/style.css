@@ -149,6 +149,19 @@ code {
   color: var(--blue-dark);
 }
 
+.hero__role {
+  margin-top: 6px;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--gray);
+}
+
+/* Keep "(Website & Mobile App)" together when the line wraps */
+.hero__role span {
+  white-space: nowrap;
+}
+
 .hero__title {
   margin-top: 10px;
   font-size: 29px;
@@ -856,6 +869,10 @@ code {
     font-size: 38px;
   }
 
+  .hero__role {
+    font-size: 17px;
+  }
+
   .hero__title {
     font-size: 18px;
   }
@@ -912,6 +929,11 @@ code {
 
   .hero__name {
     font-size: 28px;
+  }
+
+  .hero__role {
+    margin-top: 4px;
+    font-size: 15px;
   }
 
   .hero__title {
